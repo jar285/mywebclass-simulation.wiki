@@ -47,7 +47,7 @@ To install and run the MyWebClass-simulation project, please follow these steps:
 11. Create a new YAML file in the workflows directory called "deploy.yml" and paste the following code:
 
 
-    ``name: Deploy to GitHub Pages
+    `name: Deploy to GitHub Pages
        on:
      
     push:
@@ -78,7 +78,7 @@ To install and run the MyWebClass-simulation project, please follow these steps:
       uses: peaceiris/actions-gh-pages@v3
       with:
         github_token: ${{ secrets.GITHUB_TOKEN }}
-        publish_dir: ./dist``
+        publish_dir: ./dist`
 
 12. Commit and push the changes to GitHub by running the following commands in your terminal:
 
