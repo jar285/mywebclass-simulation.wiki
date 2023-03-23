@@ -12,5 +12,4 @@
 
 **Define Acceptance Criteria**: Clear acceptance criteria should be established for each user story, and the final results should be demonstrated against those criteria.
 
-**Estimate the Required Effort**: A realistic estimate of the effort required for each user story must be made, which will help plan the work and keep the team aligned on many expectations. in this case several 2/3 weeks both to investigate and the implementation
-2
+**Estimate the Required Effort**: A realistic estimate of the effort required for each user story must be made, which will help plan the work and keep the team aligned on many expectations. in this case several 2/3 weeks both to investigate and the implementation.
