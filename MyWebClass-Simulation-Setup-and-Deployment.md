@@ -47,7 +47,7 @@ To install and run the MyWebClass-simulation project, please follow these steps:
 11. Create a new YAML file in the workflows directory called "deploy.yml" and paste the following code:
 
 
-    `name: Deploy to GitHub Pages
+    ``name: Deploy to GitHub Pages``
        on:
      
     push:
