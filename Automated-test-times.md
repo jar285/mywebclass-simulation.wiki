@@ -4,7 +4,7 @@
 # Initiative:
 * Improve automated test times
 
-epics:
+# epics:
 * Evaluation of automated test tools
 * Design and implementation of automated test cases
 * Integration of automated tests in the development process
