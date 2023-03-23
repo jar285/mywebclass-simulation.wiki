@@ -64,23 +64,24 @@
 
 # Assign Story Points:
 
-* Conduct keyword research to identify target keywords
+* Conduct keyword research to identify target keywords - 3
 
-* Optimize website content for target keywords
+* Optimize website content for target keywords - 5
 
-* Implement meta tags and descriptions for improved click-through rates
+* Implement meta tags and descriptions for improved click-through rates - 2
 
-* Optimize website structure for better crawlability and indexing
+* Optimize website structure for better crawlability and indexing - 8
 
-* Conduct backlink analysis and develop link building strategy
+* Conduct backlink analysis and develop link building strategy - 13
 
-* Optimize website for local search results
+* Optimize website for local search results - 5
 
-* Improve website speed and performance
+* Improve website speed and performance - 8
 
-* Implement structured data for improved search results display 
+* Implement structured data for improved search results display - 3
 
-* Monitor and track website ranking and traffic 
+* Monitor and track website ranking and traffic - 2
+
 
 # Define Acceptance Criteria:
 
