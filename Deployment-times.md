@@ -29,5 +29,16 @@
 * Actionable solutions researched and implemented
 * Measurable metrics established and tracked
 
+# Assign Story Points:
+* Conduct research on current deployment times and identify areas for improvement - 5
+
+* Research and evaluate best practices for improving deployment times - 8
+
+* Implement identified improvements and measure the impact on deployment times - 13
+
+* Continuously monitor and adjust deployment process to optimize efficiency - 5
+
+* Create a dashboard to track deployment times and improvements over time - 3
+
 # Estimate Effort Required:
 * Total estimated effort: 9-15 hours
