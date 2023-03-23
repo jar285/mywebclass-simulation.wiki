@@ -20,10 +20,7 @@
 
 * Prioritize user stories based on their importance and urgency.
 * Define the fields and metrics that will be used to monitor the progress of the prioritized user stories in the deployment tool.
-# Assign Story Points:
 
-* Assign story points to user stories based on their complexity and required effort.
-* Define the fields and metrics that will be used to monitor the progress of user stories based on story points in the deployment tool.
 # Define Acceptance Criteria:
 
 * Define acceptance criteria for each user story.
