@@ -47,13 +47,16 @@ To install and run the MyWebClass-simulation project, please follow these steps:
 11. Create a new YAML file in the workflows directory called "deploy.yml" and paste the following code:
 
 
-`` name: Deploy to GitHub Pages``
-   on:
-     push:
-     branches:
+    name: Deploy to GitHub Pages
+       on:
+     
+    push:
+    
+    branches:
       - main
-   jobs:
-      build-and-deploy:
+
+    jobs:
+       build-and-deploy:
          runs-on: ubuntu-latest
 
     steps:
@@ -77,7 +80,7 @@ To install and run the MyWebClass-simulation project, please follow these steps:
         github_token: ${{ secrets.GITHUB_TOKEN }}
         publish_dir: ./dist``
 
-### 12. Commit and push the changes to GitHub by running the following commands in your terminal:
+12. Commit and push the changes to GitHub by running the following commands in your terminal:
 
 ``git add .github/workflows/deploy.yml``
 
@@ -85,4 +88,4 @@ To install and run the MyWebClass-simulation project, please follow these steps:
 
 ``git push``
 
-### 13. Return the GitHub workflow under Actions to deploy the website.
+13. Return the GitHub workflow under Actions to deploy the website.
