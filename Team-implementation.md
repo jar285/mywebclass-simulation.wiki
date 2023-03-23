@@ -27,7 +27,8 @@
 * Define the fields and metrics that will be used to monitor the progress of meeting the acceptance criteria in the deployment tool.
 # Estimate Effort Required:
 
-* Evaluate each user story and its related tasks to determine the effort required.
-* Use story points or other methods to estimate the effort required accurately.
-* Continuously monitor and adjust the effort estimation process throughout the sprint as needed.
+* Configure the deployment tool: 4-6 hours
+* Create and test deployment scripts: 6-10 hours
+* Set up continuous integration and deployment: 4-6 hours
+* Train team members on deployment process: 2-4 hours
 
