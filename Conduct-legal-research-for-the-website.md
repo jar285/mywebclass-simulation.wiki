@@ -24,7 +24,7 @@
 * The changes have been reviewed by a qualified lawyer to ensure that all relevant legal requirements are met.
 * Testing and troubleshooting
 
-User Stories Prioritization:
+# User Stories Prioritization:
 
 * legal investigation/ high
 * Implementation of legal changes/high
