@@ -2,27 +2,40 @@
 * Identification of applicable laws and regulations
 * Investigation of specific legal issues
 
-# Initiatives, Epics and Smaller User Stories:
+# Initiatives:
 * Understanding user requirements
 * Identification and planning of initiatives and epics
 * Creation of smaller user stories from initiatives and epics.
 
-# Prioritization of User Stories:
-* Identification of user needs and objectives
-* Business Impact Assessment
-* Prioritization of user stories based on their importance and urgency
+# epics:
 
-# Story Points Assignment:
-* Evaluating the complexity of each user story
-* Estimation of the effort required to complete each user story
-* Assignment of story points based on the complexity and effort required to complete each user story
+* legal investigation
+* Implementation of legal changes
+* Testing and troubleshooting
+# User Stories:
+* As a user, I want a thorough investigation of the laws to be carried out and apply exclusively to the website, to ensure that all relevant legal requirements are met.
 
-# Definition of Acceptance Criteria:
-* Clear understanding of what is expected from each user story
-* Identification of how the success of the implementation will be measured
-* Definition of specific and measurable acceptance criteria
+* As a user, I want the necessary changes to the website to be implemented to comply with the legal requirements identified during the legal investigation.
+* As a user, I want the website to be extensively tested to ensure that all legal requirements are met and any issues that arise are resolved.
+# Criteria of acceptance:
+* Extensive testing of the website has been carried out to ensure that all legal requirements identified during the legal investigation are met.
+* All issues identified during testing have been documented and successfully addressed.
+* All necessary changes have been made to the website to comply with the legal requirements identified during the legal investigation.
+* The changes have been reviewed by a qualified lawyer to ensure that all relevant legal requirements are met.
+* Testing and troubleshooting
 
-# Estimate of Required Effort:
-* Clear understanding of user requirements
-* Evaluating the complexity of each user story
-* Realistic estimate of the effort required to complete each user story.
+User Stories Prioritization:
+
+* legal investigation/ high
+* Implementation of legal changes/high
+* Testing and troubleshooting/high
+# Story Point Assignment:
+
+* legal research: 8
+* Implementation of legal changes: 13
+* Testing and troubleshooting: 10
+# Estimate of required effort:
+
+* Legal research: 15-20 hours
+* Implementation of legal changes: 25-30 hours
+* Testing and troubleshooting: 40-50 hours
