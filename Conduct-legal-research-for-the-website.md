@@ -15,7 +15,7 @@
 # User Stories:
 * As a user, I want a thorough investigation of the laws to be carried out and apply exclusively to the website, to ensure that all relevant legal requirements are met.
 
-*As a user/customer, I want to see a cookie pop-up on the websites I visit, so that I can understand how my personal data is used and decide if I want to accept or reject cookies.
+* As a user/customer, I want to see a cookie pop-up on the websites I visit, so that I can understand how my personal data is used and decide if I want to accept or reject cookies.
 
 * As a user, I want the necessary changes to the website to be implemented to comply with the legal requirements identified during the legal investigation.
 * As a user, I want the website to be extensively tested to ensure that all legal requirements are met and any issues that arise are resolved.
